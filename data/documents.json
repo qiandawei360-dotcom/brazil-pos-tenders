@@ -1,108 +1,185 @@
 [
  {
-  "pncp_id": "01263896000164-1-000447/2026",
+  "pncp_id": "13161344000124-1-000016/2026",
   "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "SEI_MCTI - 13871726 - Memorando.pdf",
-  "published_at": "2026-07-08T15:56:57",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/01263896000164/compras/2026/000447/arquivos/1"
+  "doc_title": "Despacho - Ato que Autoriza a Contratacao Direta.pdf",
+  "published_at": "2026-07-03T15:39:11",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/13161344000124/compras/2026/000016/arquivos/1"
  },
  {
-  "pncp_id": "00394726000156-1-000001/2026",
-  "doc_type": "Edital",
-  "doc_title": "92626705900012026000",
-  "published_at": "2026-03-30T07:09:02",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394726000156/compras/2026/000001/arquivos/1"
+  "pncp_id": "13161344000124-1-000016/2026",
+  "doc_type": "Aviso de Contratação Direta",
+  "doc_title": "Aviso de Dispensa Eletronica 07-2026.pdf",
+  "published_at": "2026-07-03T15:39:12",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/13161344000124/compras/2026/000016/arquivos/2"
  },
  {
-  "pncp_id": "00394452000103-1-008492/2026",
-  "doc_type": "Edital",
-  "doc_title": "16019905900072026000",
-  "published_at": "2026-04-29T07:05:37",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/008492/arquivos/1"
- },
- {
-  "pncp_id": "05483912000185-1-000004/2026",
-  "doc_type": "Edital",
-  "doc_title": "92512905900032026000",
-  "published_at": "2026-01-30T07:03:59",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05483912000185/compras/2026/000004/arquivos/1"
- },
- {
-  "pncp_id": "00394452000103-1-025145/2025",
-  "doc_type": "Edital",
-  "doc_title": "16011805900272025001",
-  "published_at": "2026-02-18T07:05:10",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2025/025145/arquivos/2"
- },
- {
-  "pncp_id": "00444232000139-1-000100/2026",
-  "doc_type": "Edital",
-  "doc_title": "16800405900002026000",
-  "published_at": "2026-02-23T07:06:09",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00444232000139/compras/2026/000100/arquivos/1"
- },
- {
-  "pncp_id": "00394452000103-1-010615/2026",
-  "doc_type": "Edital",
-  "doc_title": "16019905900102026000",
-  "published_at": "2026-06-01T07:14:51",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/010615/arquivos/1"
- },
- {
-  "pncp_id": "13370183000189-1-000045/2025",
-  "doc_type": "Edital",
-  "doc_title": "93000305900712025000",
-  "published_at": "2026-01-06T07:00:06",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/13370183000189/compras/2025/000045/arquivos/1"
- },
- {
-  "pncp_id": "14217327000124-1-000261/2026",
-  "doc_type": "Edital",
-  "doc_title": "EDITAL_PE_SRP_00086_2026_CATRACA_SMTI_COMANEXOS_ASSINADO.pdf",
-  "published_at": "2026-10-07T09:36:22",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/14217327000124/compras/2026/000261/arquivos/1"
- },
- {
-  "pncp_id": "01072076000195-1-000007/2026",
-  "doc_type": "Edital",
-  "doc_title": "92622405900042026000",
-  "published_at": "2026-02-03T07:04:50",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/01072076000195/compras/2026/000007/arquivos/1"
- },
- {
-  "pncp_id": "08995816000104-1-000010/2026",
-  "doc_type": "Edital",
-  "doc_title": "92587205900032026000",
-  "published_at": "2026-05-25T07:05:19",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/08995816000104/compras/2026/000010/arquivos/1"
- },
- {
-  "pncp_id": "02598119000133-1-000006/2026",
-  "doc_type": "Edital",
-  "doc_title": "92586005900022026000",
-  "published_at": "2026-02-26T07:00:49",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02598119000133/compras/2026/000006/arquivos/1"
- },
- {
-  "pncp_id": "02598119000133-1-000011/2026",
-  "doc_type": "Edital",
-  "doc_title": "92586005900042026000",
-  "published_at": "2026-03-25T07:01:04",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02598119000133/compras/2026/000011/arquivos/1"
- },
- {
-  "pncp_id": "46068425000133-1-000435/2026",
+  "pncp_id": "13161344000124-1-000019/2026",
   "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "48765 ATO.pdf",
-  "published_at": "2026-02-27T12:08:30",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/46068425000133/compras/2026/000435/arquivos/1"
+  "doc_title": "Despacho - Autorizacao da Contratacao Direta.pdf",
+  "published_at": "2026-07-31T11:18:48",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/13161344000124/compras/2026/000019/arquivos/1"
  },
  {
-  "pncp_id": "46068425000133-1-000435/2026",
+  "pncp_id": "13161344000124-1-000019/2026",
+  "doc_type": "Aviso de Contratação Direta",
+  "doc_title": "Aviso de Dispensa Eletronica 09-2026.pdf",
+  "published_at": "2026-07-31T11:18:48",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/13161344000124/compras/2026/000019/arquivos/2"
+ },
+ {
+  "pncp_id": "13161344000124-1-000020/2026",
+  "doc_type": "Ato que autoriza a Contratação Direta",
+  "doc_title": "Despacho - Autorizacao.pdf",
+  "published_at": "2026-08-13T09:02:52",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/13161344000124/compras/2026/000020/arquivos/1"
+ },
+ {
+  "pncp_id": "13161344000124-1-000020/2026",
+  "doc_type": "Aviso de Contratação Direta",
+  "doc_title": "Aviso de Dispensa Eletronica 10-2026.pdf",
+  "published_at": "2026-08-13T09:02:53",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/13161344000124/compras/2026/000020/arquivos/2"
+ },
+ {
+  "pncp_id": "42498733000148-1-001462/2026",
+  "doc_type": "Estudo Técnico Preliminar",
+  "doc_title": "ETP.pdf",
+  "published_at": "2026-07-10T13:50:02",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/42498733000148/compras/2026/001462/arquivos/1"
+ },
+ {
+  "pncp_id": "42498733000148-1-001462/2026",
   "doc_type": "Termo de Referência",
-  "doc_title": "48765 TR.pdf",
-  "published_at": "2026-02-27T12:08:31",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/46068425000133/compras/2026/000435/arquivos/2"
+  "doc_title": "TERMO DE REFERENCIA.pdf",
+  "published_at": "2026-07-10T13:50:03",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/42498733000148/compras/2026/001462/arquivos/2"
+ },
+ {
+  "pncp_id": "42498733000148-1-001462/2026",
+  "doc_type": "Aviso de Contratação Direta",
+  "doc_title": "AVISO.pdf",
+  "published_at": "2026-07-10T13:50:03",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/42498733000148/compras/2026/001462/arquivos/3"
+ },
+ {
+  "pncp_id": "42498733000148-1-001462/2026",
+  "doc_type": "Ato que autoriza a Contratação Direta",
+  "doc_title": "AUTORIZO.pdf",
+  "published_at": "2026-07-10T13:50:03",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/42498733000148/compras/2026/001462/arquivos/4"
+ },
+ {
+  "pncp_id": "22165071000187-1-000009/2026",
+  "doc_type": "Edital",
+  "doc_title": "93039405900012026000",
+  "published_at": "2026-05-15T07:16:32",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000009/arquivos/1"
+ },
+ {
+  "pncp_id": "37115458000104-1-000001/2027",
+  "doc_type": "Edital",
+  "doc_title": "SEI_570500157.000043_2026_62.pdf",
+  "published_at": "2026-12-02T10:33:37",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115458000104/compras/2027/000001/arquivos/1"
+ },
+ {
+  "pncp_id": "37115458000104-1-000001/2027",
+  "doc_type": "Termo de Referência",
+  "doc_title": "SEI_3231924_Termo_de_Referencia_Servicos_94.pdf",
+  "published_at": "2026-12-02T10:34:38",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115458000104/compras/2027/000001/arquivos/2"
+ },
+ {
+  "pncp_id": "37115458000104-1-000001/2027",
+  "doc_type": "Minuta do Contrato",
+  "doc_title": "Modelo_Contrato.pdf",
+  "published_at": "2026-12-02T10:34:39",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115458000104/compras/2027/000001/arquivos/3"
+ },
+ {
+  "pncp_id": "37115458000104-1-000001/2027",
+  "doc_type": "Outros Documentos",
+  "doc_title": "Modelo_proposta_preco.pdf",
+  "published_at": "2026-12-02T10:34:40",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115458000104/compras/2027/000001/arquivos/4"
+ },
+ {
+  "pncp_id": "15519361000116-1-000003/2026",
+  "doc_type": "Ato que autoriza a Contratação Direta",
+  "doc_title": "SEI_0096583886_DETRAN___Despacho_70.pdf",
+  "published_at": "2026-02-03T09:53:39",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15519361000116/compras/2026/000003/arquivos/1"
+ },
+ {
+  "pncp_id": "15519361000116-1-000003/2026",
+  "doc_type": "Outros Documentos",
+  "doc_title": "SEI_140.01306393_2025_23.pdf",
+  "published_at": "2026-02-03T09:53:43",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15519361000116/compras/2026/000003/arquivos/2"
+ },
+ {
+  "pncp_id": "15519361000116-1-000003/2026",
+  "doc_type": "Outros Documentos",
+  "doc_title": "Memoria de Calculo - Sistemas Cloud.pdf",
+  "published_at": "2026-02-03T09:53:43",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15519361000116/compras/2026/000003/arquivos/3"
+ },
+ {
+  "pncp_id": "15519361000116-1-000003/2026",
+  "doc_type": "Estudo Técnico Preliminar",
+  "doc_title": "2/2026.pdf",
+  "published_at": "2026-02-03T09:53:44",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15519361000116/compras/2026/000003/arquivos/4"
+ },
+ {
+  "pncp_id": "15519361000116-1-000003/2026",
+  "doc_type": "Outros Documentos",
+  "doc_title": "Anexo Cronograma (1).pdf",
+  "published_at": "2026-02-03T10:00:43",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15519361000116/compras/2026/000003/arquivos/5"
+ },
+ {
+  "pncp_id": "15519361000116-1-000003/2026",
+  "doc_type": "Outros Documentos",
+  "doc_title": "2/2026.pdf",
+  "published_at": "2026-02-03T10:00:44",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15519361000116/compras/2026/000003/arquivos/6"
+ },
+ {
+  "pncp_id": "61919643000209-1-000023/2026",
+  "doc_type": "Mapa de Riscos",
+  "doc_title": "Mapa de riscos - Cartao de Credito.pdf",
+  "published_at": "2026-07-10T14:22:38",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61919643000209/compras/2026/000023/arquivos/1"
+ },
+ {
+  "pncp_id": "61919643000209-1-000023/2026",
+  "doc_type": "Edital",
+  "doc_title": "Edital e Anexos .pdf",
+  "published_at": "2026-07-24T14:41:40",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61919643000209/compras/2026/000023/arquivos/3"
+ },
+ {
+  "pncp_id": "61919643000209-1-000011/2026",
+  "doc_type": "Estudo Técnico Preliminar",
+  "doc_title": "4. ETP - Justificativa para Dispensa.pdf",
+  "published_at": "2026-04-14T08:59:03",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61919643000209/compras/2026/000011/arquivos/1"
+ },
+ {
+  "pncp_id": "61919643000209-1-000011/2026",
+  "doc_type": "Ato que autoriza a Contratação Direta",
+  "doc_title": "19. Autorizacao Presidente - Cartao de Credito (1).pdf",
+  "published_at": "2026-04-14T08:59:04",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61919643000209/compras/2026/000011/arquivos/2"
+ },
+ {
+  "pncp_id": "61919643000209-1-000011/2026",
+  "doc_type": "Termo de Referência",
+  "doc_title": "6. Termo de Referencia - Cartao de Credito - Final (1).pdf",
+  "published_at": "2026-04-14T08:59:05",
+  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61919643000209/compras/2026/000011/arquivos/3"
  },
  {
   "pncp_id": "43776491000170-1-000055/2026",
@@ -124,272 +201,6 @@
   "doc_title": "Despacho 160-2026-300.pdf",
   "published_at": "2026-03-17T15:55:58",
   "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/43776491000170/compras/2026/000055/arquivos/3"
- },
- {
-  "pncp_id": "37115532000184-1-000004/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "Aviso de dispensa eletronica - PCCS.pdf",
-  "published_at": "2026-03-06T13:03:58",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115532000184/compras/2026/000004/arquivos/1"
- },
- {
-  "pncp_id": "37115532000184-1-000004/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "SEI_2708298_Despacho.pdf",
-  "published_at": "2026-03-06T13:03:59",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115532000184/compras/2026/000004/arquivos/2"
- },
- {
-  "pncp_id": "00394494000136-1-000354/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "TR200604_000007_2026__1_.pdf",
-  "published_at": "2026-04-16T17:58:49",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394494000136/compras/2026/000354/arquivos/1"
- },
- {
-  "pncp_id": "00394494000136-1-000354/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "AC200604_000024_2026.pdf",
-  "published_at": "2026-04-16T17:58:50",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394494000136/compras/2026/000354/arquivos/2"
- },
- {
-  "pncp_id": "00394494000136-1-000354/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Autorizacao.pdf",
-  "published_at": "2026-04-16T17:58:50",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394494000136/compras/2026/000354/arquivos/3"
- },
- {
-  "pncp_id": "00489828000155-1-000478/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Autorizacao Dispensa.pdf",
-  "published_at": "2026-09-02T10:09:27",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00489828000155/compras/2026/000478/arquivos/1"
- },
- {
-  "pncp_id": "00489828000155-1-000478/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "Aviso de Dispensa 13-2026 - Aquisicao de Toner.pdf",
-  "published_at": "2026-09-02T10:10:28",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00489828000155/compras/2026/000478/arquivos/2"
- },
- {
-  "pncp_id": "00489828000155-1-000478/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "12/2026.pdf",
-  "published_at": "2026-09-02T10:10:29",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00489828000155/compras/2026/000478/arquivos/3"
- },
- {
-  "pncp_id": "26461699000180-1-000352/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "SEI_56605761_Conab___RLC__Termo_Referencia__TR____Bens_Dispensa.pdf",
-  "published_at": "2026-10-13T17:34:36",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/26461699000180/compras/2026/000352/arquivos/1"
- },
- {
-  "pncp_id": "26461699000180-1-000352/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "SEI_56613849_Conab___Aprovacao_do_Termo_de_Referencia___60.211.pdf",
-  "published_at": "2026-10-13T17:35:36",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/26461699000180/compras/2026/000352/arquivos/2"
- },
- {
-  "pncp_id": "26461699000180-1-000352/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "SEI_56650247_Conab___Despacho.pdf",
-  "published_at": "2026-10-13T17:35:37",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/26461699000180/compras/2026/000352/arquivos/3"
- },
- {
-  "pncp_id": "95591764000105-1-000082/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "10.1 - Aviso de DE 269 - TR59.pdf",
-  "published_at": "2026-05-19T08:42:56",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/000082/arquivos/1"
- },
- {
-  "pncp_id": "95591764000105-1-000082/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "10 - Autorizacao da Contratacao.pdf",
-  "published_at": "2026-05-19T08:42:56",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/000082/arquivos/2"
- },
- {
-  "pncp_id": "95591764000105-1-000082/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "59/2026.pdf",
-  "published_at": "2026-05-19T08:42:57",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/95591764000105/compras/2026/000082/arquivos/3"
- },
- {
-  "pncp_id": "16829640000149-1-000053/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "10_Termo_de_Referencia_.pdf",
-  "published_at": "2026-05-13T13:45:07",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/16829640000149/compras/2026/000053/arquivos/1"
- },
- {
-  "pncp_id": "16829640000149-1-000053/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "09_Ato_que_autoriza.pdf",
-  "published_at": "2026-05-13T13:45:07",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/16829640000149/compras/2026/000053/arquivos/2"
- },
- {
-  "pncp_id": "05058458000115-1-000098/2026",
-  "doc_type": "Edital",
-  "doc_title": "1 - EDITAL DE PREGAO - GESTAO DE FILAS.pdf",
-  "published_at": "2026-07-29T14:02:36",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05058458000115/compras/2026/000098/arquivos/1"
- },
- {
-  "pncp_id": "05058458000115-1-000098/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "2 - AVISO DE LICITACAO 99028-2026.pdf",
-  "published_at": "2026-07-29T14:02:36",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05058458000115/compras/2026/000098/arquivos/2"
- },
- {
-  "pncp_id": "05058458000115-1-000098/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "3 - TERMO_DE_REFERENCIA_NBA_027-2026_-_GERENCIAMENTO_DE_FILAS_1_assinado_assinado.pdf",
-  "published_at": "2026-07-29T14:02:37",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05058458000115/compras/2026/000098/arquivos/3"
- },
- {
-  "pncp_id": "05058458000115-1-000098/2026",
-  "doc_type": "Estudo Técnico Preliminar",
-  "doc_title": "4 - ETP N 021-2026 - EMISSAO DE SENHAS_assinado.pdf",
-  "published_at": "2026-07-29T14:02:38",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05058458000115/compras/2026/000098/arquivos/4"
- },
- {
-  "pncp_id": "05058458000115-1-000098/2026",
-  "doc_type": "Mapa de Riscos",
-  "doc_title": "5 - MAPA_DE_RISCO_assinado.pdf",
-  "published_at": "2026-07-29T14:02:39",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05058458000115/compras/2026/000098/arquivos/5"
- },
- {
-  "pncp_id": "22794608000178-1-000003/2026",
-  "doc_type": "Edital",
-  "doc_title": "92719005900032026000",
-  "published_at": "2026-03-04T07:18:03",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22794608000178/compras/2026/000003/arquivos/1"
- },
- {
-  "pncp_id": "88124961000159-1-000101/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "ANEXO I - Termo de Referencia.pdf",
-  "published_at": "2026-08-24T11:27:56",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/88124961000159/compras/2026/000101/arquivos/1"
- },
- {
-  "pncp_id": "88124961000159-1-000101/2026",
-  "doc_type": "Edital",
-  "doc_title": "Edital PE 13.2026_Equipamentos tesouraria.pdf",
-  "published_at": "2026-08-24T11:28:57",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/88124961000159/compras/2026/000101/arquivos/2"
- },
- {
-  "pncp_id": "88124961000159-1-000101/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "ANEXO II - Modelo de Proposta.pdf",
-  "published_at": "2026-08-24T11:28:58",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/88124961000159/compras/2026/000101/arquivos/3"
- },
- {
-  "pncp_id": "88124961000159-1-000101/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "ANEXO III - Minuta do Contrato.pdf",
-  "published_at": "2026-08-24T11:28:59",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/88124961000159/compras/2026/000101/arquivos/4"
- },
- {
-  "pncp_id": "88124961000159-1-000101/2026",
-  "doc_type": "Estudo Técnico Preliminar",
-  "doc_title": "Apendice i - ETP.pdf",
-  "published_at": "2026-08-24T11:29:00",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/88124961000159/compras/2026/000101/arquivos/5"
- },
- {
-  "pncp_id": "04768671000158-1-000025/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Extrato da Ata EQ TI.pdf",
-  "published_at": "2026-09-22T12:51:06",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/04768671000158/compras/2026/000025/arquivos/1"
- },
- {
-  "pncp_id": "04768671000158-1-000025/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "TR EQ DE TI.pdf",
-  "published_at": "2026-09-22T12:52:07",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/04768671000158/compras/2026/000025/arquivos/2"
- },
- {
-  "pncp_id": "04768671000158-1-000025/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "AVISO DE DISPENSA EQ TI (1).pdf",
-  "published_at": "2026-09-22T12:52:07",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/04768671000158/compras/2026/000025/arquivos/3"
- },
- {
-  "pncp_id": "04768671000158-1-000027/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "AVISO DE DISPENSA EQ TI (2).pdf",
-  "published_at": "2026-09-30T11:07:02",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/04768671000158/compras/2026/000027/arquivos/1"
- },
- {
-  "pncp_id": "04768671000158-1-000027/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Extrato da Ata EQ TI.pdf",
-  "published_at": "2026-09-30T11:08:03",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/04768671000158/compras/2026/000027/arquivos/2"
- },
- {
-  "pncp_id": "04768671000158-1-000027/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "TR EQ DE TI.pdf",
-  "published_at": "2026-09-30T11:08:04",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/04768671000158/compras/2026/000027/arquivos/3"
- },
- {
-  "pncp_id": "96291141000180-1-006077/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Despacho.pdf",
-  "published_at": "2026-09-21T08:40:58",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/96291141000180/compras/2026/006077/arquivos/1"
- },
- {
-  "pncp_id": "96291141000180-1-006077/2026",
-  "doc_type": "Estudo Técnico Preliminar",
-  "doc_title": "33/2026.pdf",
-  "published_at": "2026-09-21T08:40:59",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/96291141000180/compras/2026/006077/arquivos/2"
- },
- {
-  "pncp_id": "61914891000186-1-000080/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "AC_121101-000023-2026.zip",
-  "published_at": "2026-02-10T13:39:15",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61914891000186/compras/2026/000080/arquivos/1"
- },
- {
-  "pncp_id": "61914891000186-1-000080/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "TR121101_000540_2025 (1).pdf",
-  "published_at": "2026-02-10T13:39:16",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61914891000186/compras/2026/000080/arquivos/2"
- },
- {
-  "pncp_id": "61914891000186-1-000080/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "23/2026.pdf",
-  "published_at": "2026-02-10T13:39:16",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/61914891000186/compras/2026/000080/arquivos/3"
  },
  {
   "pncp_id": "59108100000189-1-000028/2026",
@@ -455,388 +266,10 @@
   "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/59108100000189/compras/2026/000028/arquivos/9"
  },
  {
-  "pncp_id": "46068425000133-1-000427/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "1861 TR.pdf",
-  "published_at": "2026-02-27T10:06:15",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/46068425000133/compras/2026/000427/arquivos/1"
- },
- {
-  "pncp_id": "46068425000133-1-000427/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "1861 ATO.pdf",
-  "published_at": "2026-02-27T10:06:16",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/46068425000133/compras/2026/000427/arquivos/2"
- },
- {
-  "pncp_id": "66998782000108-1-000004/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Deliberacao da Presidencia - Ratificacao de Autuacao - Relogio de Ponto.pdf",
-  "published_at": "2026-03-13T11:23:09",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/66998782000108/compras/2026/000004/arquivos/1"
- },
- {
-  "pncp_id": "66998782000108-1-000004/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "TR Dispensa - Relogio de Ponto.pdf",
-  "published_at": "2026-03-13T11:23:10",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/66998782000108/compras/2026/000004/arquivos/2"
- },
- {
-  "pncp_id": "00394452000103-1-014220/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "EDITAL NOTEBOOK.zip",
-  "published_at": "2026-07-22T11:05:48",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/014220/arquivos/1"
- },
- {
-  "pncp_id": "00394452000103-1-014220/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "DIEx de Solicitacao - notebook.pdf",
-  "published_at": "2026-07-22T11:05:49",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394452000103/compras/2026/014220/arquivos/2"
- },
- {
-  "pncp_id": "48031918000124-1-001836/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "23 - ATO DE AUTORIZACAO (2)_assinado.pdf",
-  "published_at": "2026-07-31T08:14:01",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/001836/arquivos/1"
- },
- {
-  "pncp_id": "48031918000124-1-001836/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "67/2026.pdf",
-  "published_at": "2026-07-31T08:14:02",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/001836/arquivos/2"
- },
- {
-  "pncp_id": "00394429000100-1-001006/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "Aviso.pdf",
-  "published_at": "2026-05-15T10:18:11",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/001006/arquivos/1"
- },
- {
-  "pncp_id": "00394429000100-1-001006/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "Termo de Referencia.pdf",
-  "published_at": "2026-05-15T10:18:11",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/001006/arquivos/2"
- },
- {
-  "pncp_id": "00394429000100-1-001006/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "autorizacao de despesa.pdf",
-  "published_at": "2026-05-15T10:18:12",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/001006/arquivos/3"
- },
- {
-  "pncp_id": "09571854000100-1-000008/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Aprovacao OD.pdf",
-  "published_at": "2026-07-06T13:36:59",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/09571854000100/compras/2026/000008/arquivos/2"
- },
- {
-  "pncp_id": "09571854000100-1-000008/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "Local.pdf",
-  "published_at": "2026-07-06T13:37:00",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/09571854000100/compras/2026/000008/arquivos/3"
- },
- {
-  "pncp_id": "09571854000100-1-000008/2026",
-  "doc_type": "Estudo Técnico Preliminar",
-  "doc_title": "ETP160004_000041_2026 (2).pdf",
-  "published_at": "2026-07-06T13:37:01",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/09571854000100/compras/2026/000008/arquivos/4"
- },
- {
-  "pncp_id": "09571854000100-1-000008/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "74/2026.pdf",
-  "published_at": "2026-07-06T13:37:05",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/09571854000100/compras/2026/000008/arquivos/5"
- },
- {
-  "pncp_id": "09571854000100-1-000008/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "REVOGACAO DE DISPENSA ELETRONICA.pdf",
-  "published_at": "2026-07-14T11:18:29",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/09571854000100/compras/2026/000008/arquivos/6"
- },
- {
-  "pncp_id": "33787094000140-1-000441/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Contratacao_direta.pdf",
-  "published_at": "2026-09-28T17:10:34",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/33787094000140/compras/2026/000441/arquivos/1"
- },
- {
-  "pncp_id": "33787094000140-1-000441/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "14/2026.pdf",
-  "published_at": "2026-09-28T17:10:35",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/33787094000140/compras/2026/000441/arquivos/2"
- },
- {
-  "pncp_id": "05472936000139-1-000063/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "006. Termo de Referencia.pdf",
-  "published_at": "2026-03-31T15:00:04",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05472936000139/compras/2026/000063/arquivos/1"
- },
- {
-  "pncp_id": "05472936000139-1-000063/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "008. Aviso de contratacao.pdf",
-  "published_at": "2026-03-31T15:07:05",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05472936000139/compras/2026/000063/arquivos/2"
- },
- {
-  "pncp_id": "05472936000139-1-000063/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "005. Memorando interno.pdf",
-  "published_at": "2026-03-31T15:07:06",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/05472936000139/compras/2026/000063/arquivos/3"
- },
- {
-  "pncp_id": "00348003000110-1-000033/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "SEI_13231117_Ato_de_Autorizacao_de_Abertura_de_Processo.pdf",
-  "published_at": "2026-03-02T16:14:48",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00348003000110/compras/2026/000033/arquivos/1"
- },
- {
-  "pncp_id": "00348003000110-1-000033/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "SEI_13259222_Termo_de_Referencia.pdf",
-  "published_at": "2026-03-02T16:14:48",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00348003000110/compras/2026/000033/arquivos/2"
- },
- {
-  "pncp_id": "00348003000110-1-000023/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "SEI_13231117_Ato_de_Autorizacao_de_Abertura_de_Processo.pdf",
-  "published_at": "2026-02-24T14:46:44",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00348003000110/compras/2026/000023/arquivos/1"
- },
- {
-  "pncp_id": "00348003000110-1-000023/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "SEI_13214918_Termo_de_Referencia.pdf",
-  "published_at": "2026-02-24T14:46:45",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/00348003000110/compras/2026/000023/arquivos/2"
- },
- {
-  "pncp_id": "02919554000112-1-000011/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "Termo Pequeno Valor ass.pdf",
-  "published_at": "2026-06-22T14:42:42",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02919554000112/compras/2026/000011/arquivos/1"
- },
- {
-  "pncp_id": "02919554000112-1-000011/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "homologacao ass.pdf",
-  "published_at": "2026-06-22T14:42:43",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02919554000112/compras/2026/000011/arquivos/2"
- },
- {
-  "pncp_id": "02919554000112-1-000011/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "adjudicacao ass.pdf",
-  "published_at": "2026-06-22T14:42:43",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02919554000112/compras/2026/000011/arquivos/3"
- },
- {
-  "pncp_id": "02919554000112-1-000011/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "extrato ass.pdf",
-  "published_at": "2026-06-22T14:42:44",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02919554000112/compras/2026/000011/arquivos/4"
- },
- {
-  "pncp_id": "02919554000112-1-000011/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "Aviso ass.pdf",
-  "published_at": "2026-06-22T14:42:45",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02919554000112/compras/2026/000011/arquivos/5"
- },
- {
-  "pncp_id": "02919554000112-1-000011/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Despacho autoriza contratacao ass.pdf",
-  "published_at": "2026-06-22T14:42:45",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/02919554000112/compras/2026/000011/arquivos/6"
- },
- {
   "pncp_id": "07954480000179-1-027692/2026",
   "doc_type": "Edital",
   "doc_title": "PE20260072CAGECE.pdf",
   "published_at": "2026-11-25T15:18:22",
   "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/027692/arquivos/1"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Estudo Técnico Preliminar",
-  "doc_title": "Estudo Tecnico Preliminar.pdf",
-  "published_at": "2026-07-10T16:43:48",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/1"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "Termo de Referencia.pdf",
-  "published_at": "2026-07-10T16:43:49",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/2"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Documento de Formalização da Demanda - DFD",
-  "doc_title": "DFD.pdf",
-  "published_at": "2026-07-10T16:43:49",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/3"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "mapa de preco.pdf",
-  "published_at": "2026-07-10T16:43:50",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/4"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "Aviso de Contratacao.pdf",
-  "published_at": "2026-07-10T16:43:50",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/5"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "ATO DE AUTORIZACAO PARA CONTRATACAO - PREGAO ELETRONICO.pdf",
-  "published_at": "2026-07-10T16:43:50",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/6"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Edital",
-  "doc_title": "Edital n 02.2026 - Meios de Pagamento.pdf",
-  "published_at": "2026-07-10T16:43:51",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/7"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Minuta do Contrato",
-  "doc_title": "Minuta de Contrato.pdf",
-  "published_at": "2026-07-10T16:43:52",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/8"
- },
- {
-  "pncp_id": "22165071000187-1-000013/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "Demais Anexos.pdf",
-  "published_at": "2026-07-10T16:43:52",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000013/arquivos/9"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "ATO DE AUTORIZACAO PARA CONTRATACAO DIRETA POR DISPENSA DE LICITACAO.doc",
-  "published_at": "2026-07-11T13:23:42",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/1"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "Aviso de Contratacao.pdf",
-  "published_at": "2026-07-11T13:23:43",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/2"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Documento de Formalização da Demanda - DFD",
-  "doc_title": "DFD.pdf",
-  "published_at": "2026-07-11T13:23:43",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/3"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Minuta do Contrato",
-  "doc_title": "Minuta de Contrato.pdf",
-  "published_at": "2026-07-11T13:23:44",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/4"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Termo de Referência",
-  "doc_title": "Termo de Referencia.pdf",
-  "published_at": "2026-07-11T13:23:44",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/5"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Estudo Técnico Preliminar",
-  "doc_title": "Estudo Tecnico Preliminar.pdf",
-  "published_at": "2026-07-11T13:23:45",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/6"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Mapa de Riscos",
-  "doc_title": "mapa de preco.pdf",
-  "published_at": "2026-07-11T13:23:45",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/7"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Outros Documentos",
-  "doc_title": "Demais Anexos.pdf",
-  "published_at": "2026-07-11T13:23:46",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/8"
- },
- {
-  "pncp_id": "22165071000187-1-000014/2026",
-  "doc_type": "Edital",
-  "doc_title": "Edital n 02.2026 - Meios de Pagamento.pdf",
-  "published_at": "2026-07-11T13:23:46",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/22165071000187/compras/2026/000014/arquivos/9"
- },
- {
-  "pncp_id": "15126437000305-1-001521/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "EDITAL - Dispensa Elet. SRP N 7_2026.zip",
-  "published_at": "2026-04-30T12:42:29",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/001521/arquivos/1"
- },
- {
-  "pncp_id": "15126437000305-1-001521/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "Ato Instauracao Processo Dispensa Eletronica n 7.pdf",
-  "published_at": "2026-04-30T12:42:29",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/001521/arquivos/2"
- },
- {
-  "pncp_id": "15126437000305-1-001521/2026",
-  "doc_type": "Estudo Técnico Preliminar",
-  "doc_title": "8/2026.pdf",
-  "published_at": "2026-04-30T12:42:30",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/001521/arquivos/3"
- },
- {
-  "pncp_id": "15126437000305-1-001670/2026",
-  "doc_type": "Aviso de Contratação Direta",
-  "doc_title": "DISPENSA ELETRONICA N 10-2026.zip",
-  "published_at": "2026-05-12T15:00:32",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/001670/arquivos/1"
- },
- {
-  "pncp_id": "15126437000305-1-001670/2026",
-  "doc_type": "Ato que autoriza a Contratação Direta",
-  "doc_title": "SEI_SEDE - 60766565 - RCC 3.0 - Ato Instauracao de Processo Licitatorio.pdf",
-  "published_at": "2026-05-12T15:00:32",
-  "download_url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/001670/arquivos/2"
  }
 ]
