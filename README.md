@@ -109,7 +109,6 @@ python3 _tools/build_rows.py           # 归集 + 2027 口径 + 机会分级 + �
 python3 _tools/build_xlsx.py           # 生成 Excel
 python3 _tools/build_publish_data.py   # 生成发布版精简数据集
 ```
-
 判定规则集中在 `_tools/pos_rules.py`，改口径只需改这一个文件。
 
 ---
